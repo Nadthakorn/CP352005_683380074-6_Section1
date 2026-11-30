@@ -1,13 +1,10 @@
 <div align="center">
 
 # 🌐 CP352005 Computer Networks
-### Portfolio & Submission Repository
 
 ![Course](https://img.shields.io/badge/Course-CP352005-0052CC?style=for-the-badge)
 ![University](https://img.shields.io/badge/KKU-College%20of%20Computing-A73B24?style=for-the-badge)
 ![Semester](https://img.shields.io/badge/Academic%20Year-2026-2EA44F?style=for-the-badge)
-
-*คลังรวบรวมผลงาน รายงานการบ้าน ปฏิบัติการเครือข่าย และใบประกาศนียบัตร ประจำรายวิชา CP352005*
 
 </div>
 
@@ -20,16 +17,7 @@
 | **ชื่อ - นามสกุล** | นายณัฎฐากร ศรีชน (Nadthakorn Srichon) |
 | **รหัสนักศึกษา** | `683380074-6` |
 | **กลุ่มเรียน (Section)** | `Section 1` |
-| **สาขาวิชา** | วิทยาการคอมพิวเตอร์ (Computer Science) วิทยาลัยการคอมพิวเตอร์ มหาวิทยาลัยขอนแก่น |
 | **อีเมลมหาวิทยาลัย** | `nadthakorn.s@kkumail.com` |
-
----
-
-## 🛠️ เครื่องมือที่ใช้ในรายวิชา (Tools & Environment)
-
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-Network%20Simulation-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![Git](https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)
 
 ---
 
