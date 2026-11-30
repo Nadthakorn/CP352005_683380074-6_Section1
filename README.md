@@ -26,8 +26,8 @@
 ### 1. การบ้าน (Assignments)
 | รหัสงาน | หัวข้องาน | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
-| **ASS01** | Personal Essay: Networks in Daily Life & Dream Network | `PDF` | 🟢 Completed | [📄 เปิดดูไฟล์ PDF](ASSIGNMENTS/ASS01/CP352005_ASS01_683380074-6.pdf) |
-| **ASS02** | Assignment 2 | `-` | ⚪ Not Started | [📁 เปิดโฟลเดอร์](ASSIGNMENTS/ASS02/) |
+| **ASS01** | Personal Essay: Networks in Daily Life & Dream Network | `PDF` | 🟢 Completed | [ เปิดดูไฟล์ PDF](ASSIGNMENTS/ASS01/CP352005_ASS01_683380074-6.pdf) |
+| **ASS02** | Assignment 2 | `-` | ⚪ Not Started | [ เปิดโฟลเดอร์](ASSIGNMENTS/ASS02/) |
 | **ASS03** | Assignment 3 | `-` | ⚪ Not Started | `-` |
 
 ### 2. งานปฏิบัติการ (Laboratory)
