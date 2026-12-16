@@ -28,7 +28,7 @@
 | :---: | :--- | :---: | :---: | :---: |
 | **ASS01** | Personal Essay: Networks in Daily Life & Dream Network | `PDF` | 🟢 Completed | [เปิดดูไฟล์ PDF](ASSIGNMENTS/ASS01/CP352005_ASS01_683380074-6.pdf) |
 | **ASS02** | Assignment 2 | `-` | 🟢 Completed | [เปิดโฟลเดอร์](ASSIGNMENTS/ASS02/) |
-| **ASS03** | Assignment 3 | `-` | ⚪ Not Started | `-` |
+| **ASS03** | Assignment 3 | `-` | 🟢 Completed | [เปิดโฟลเดอร์](ASSIGNMENTS/ASS03/)  |
 
 ### 2. งานปฏิบัติการ (Laboratory)
 | รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
