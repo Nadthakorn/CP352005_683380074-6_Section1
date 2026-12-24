@@ -40,6 +40,6 @@
 ### 3. ใบประกาศนียบัตร (Certificates)
 | ลำดับ | รายชื่อหลักสูตร / สถาบัน | สถาบันผู้ออกบัตร | สถานะ | เอกสารอ้างอิง |
 | :---: | :--- | :---: | :---: | :---: |
-| `01` | Getting Started with Cisco Packet Tracer | - | 🟢 Completed | [เปิดโฟลเดอร์](CERTIFICATE/) |
+| `01` | Getting Started with Cisco Packet Tracer | Khon Kaen University, Faculty of Science / Cisco Networking Academy | 🟢 Completed | [เปิดโฟลเดอร์](CERTIFICATE/) |
 
 > **หมายเหตุสถานะ:** `🟢 Completed` ส่งงานเรียบร้อยแล้ว | `🟡 In Progress` กำลังดำเนินการ | `⚪ Not Started` ยังไม่เริ่ม
